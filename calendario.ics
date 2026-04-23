@@ -1,0 +1,660 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eliseo//Dias Internacionales UNESCO//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Días Internacionales UNESCO
+X-WR-CALDESC:Días internacionales y mundiales según UNESCO/ONU en español
+X-WR-TIMEZONE:Europe/Madrid
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:0127-día-internacional-de-conmemora@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de Conmemoración en memoria de las víctimas del Holocausto
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/holocaust-remembrance
+END:VEVENT
+BEGIN:VEVENT
+UID:0204-día-mundial-contra-el-cáncer@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial contra el Cáncer
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/cancer
+END:VEVENT
+BEGIN:VEVENT
+UID:0211-día-internacional-de-la-mujer-@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Mujer y la Niña en la Ciencia
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/women-girls-science
+END:VEVENT
+BEGIN:VEVENT
+UID:0213-día-mundial-de-la-radio@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Radio
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/radio
+END:VEVENT
+BEGIN:VEVENT
+UID:0220-día-mundial-de-la-justicia-soc@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Justicia Social
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/social-justice
+END:VEVENT
+BEGIN:VEVENT
+UID:0221-día-internacional-de-la-lengua@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Lengua Materna
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/mother-language
+END:VEVENT
+BEGIN:VEVENT
+UID:0308-día-internacional-de-la-mujer@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Mujer
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/women
+END:VEVENT
+BEGIN:VEVENT
+UID:0320-día-internacional-de-la-felici@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Felicidad
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/happiness
+END:VEVENT
+BEGIN:VEVENT
+UID:0321-día-internacional-de-los-bosqu@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de los Bosques
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/forests
+END:VEVENT
+BEGIN:VEVENT
+UID:0321-día-mundial-de-la-poesía@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Poesía
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/poetry
+END:VEVENT
+BEGIN:VEVENT
+UID:0322-día-mundial-del-agua@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del Agua
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/water
+END:VEVENT
+BEGIN:VEVENT
+UID:0323-día-meteorológico-mundial@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+RRULE:FREQ=YEARLY
+SUMMARY:Día Meteorológico Mundial
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/meteorology
+END:VEVENT
+BEGIN:VEVENT
+UID:0402-día-internacional-del-libro-in@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional del Libro Infantil y Juvenil
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/childrens-book
+END:VEVENT
+BEGIN:VEVENT
+UID:0407-día-mundial-de-la-salud@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Salud
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/health
+END:VEVENT
+BEGIN:VEVENT
+UID:0422-día-de-la-tierra@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+RRULE:FREQ=YEARLY
+SUMMARY:Día de la Tierra
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/earth
+END:VEVENT
+BEGIN:VEVENT
+UID:0423-día-mundial-del-libro-y-del-de@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del Libro y del Derecho de Autor
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/book
+END:VEVENT
+BEGIN:VEVENT
+UID:0425-día-mundial-del-paludismo@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del Paludismo
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/malaria
+END:VEVENT
+BEGIN:VEVENT
+UID:0503-día-mundial-de-la-libertad-de-@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Libertad de Prensa
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/press-freedom
+END:VEVENT
+BEGIN:VEVENT
+UID:0515-día-internacional-de-la-famili@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Familia
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/families
+END:VEVENT
+BEGIN:VEVENT
+UID:0517-día-mundial-de-la-sociedad-de-@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Sociedad de la Información
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/information-society
+END:VEVENT
+BEGIN:VEVENT
+UID:0518-día-internacional-de-los-museo@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de los Museos
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/museums
+END:VEVENT
+BEGIN:VEVENT
+UID:0521-día-mundial-de-la-diversidad-c@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Diversidad Cultural para el Diálogo y el Desarrollo
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/cultural-diversity
+END:VEVENT
+BEGIN:VEVENT
+UID:0522-día-internacional-de-la-divers@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Diversidad Biológica
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/biological-diversity
+END:VEVENT
+BEGIN:VEVENT
+UID:0531-día-mundial-sin-tabaco@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial sin Tabaco
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/tobacco
+END:VEVENT
+BEGIN:VEVENT
+UID:0601-día-mundial-de-los-padres@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de los Padres
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/parents
+END:VEVENT
+BEGIN:VEVENT
+UID:0605-día-mundial-del-medio-ambiente@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del Medio Ambiente
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/environment
+END:VEVENT
+BEGIN:VEVENT
+UID:0608-día-mundial-de-los-océanos@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de los Océanos
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/ocean
+END:VEVENT
+BEGIN:VEVENT
+UID:0617-día-mundial-de-lucha-contra-la@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de Lucha contra la Desertificación y la Sequía
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/desertification
+END:VEVENT
+BEGIN:VEVENT
+UID:0621-día-mundial-de-la-música@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Música
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/music
+END:VEVENT
+BEGIN:VEVENT
+UID:0626-día-internacional-contra-el-us@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional contra el Uso Indebido y el Tráfico Ilícito de Drogas
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/drugs
+END:VEVENT
+BEGIN:VEVENT
+UID:0711-día-mundial-de-la-población@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Población
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/population
+END:VEVENT
+BEGIN:VEVENT
+UID:0730-día-internacional-de-la-amista@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Amistad
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/friendship
+END:VEVENT
+BEGIN:VEVENT
+UID:0809-día-internacional-de-los-puebl@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de los Pueblos Indígenas del Mundo
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/indigenous-peoples
+END:VEVENT
+BEGIN:VEVENT
+UID:0812-día-internacional-de-la-juvent@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Juventud
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/youth
+END:VEVENT
+BEGIN:VEVENT
+UID:0905-día-internacional-de-la-carida@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Caridad
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/charity
+END:VEVENT
+BEGIN:VEVENT
+UID:0908-día-internacional-de-la-alfabe@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Alfabetización
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/literacy
+END:VEVENT
+BEGIN:VEVENT
+UID:0915-día-internacional-de-la-democr@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Democracia
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/democracy
+END:VEVENT
+BEGIN:VEVENT
+UID:0916-día-internacional-para-la-pres@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional para la Preservación de la Capa de Ozono
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/ozone
+END:VEVENT
+BEGIN:VEVENT
+UID:0921-día-internacional-de-la-paz@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Paz
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/peace
+END:VEVENT
+BEGIN:VEVENT
+UID:0927-día-mundial-del-turismo@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del Turismo
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/tourism
+END:VEVENT
+BEGIN:VEVENT
+UID:0928-día-internacional-del-derecho-@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional del Derecho a Saber
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/right-to-know
+END:VEVENT
+BEGIN:VEVENT
+UID:1001-día-internacional-de-las-perso@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de las Personas de Edad
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/older-persons
+END:VEVENT
+BEGIN:VEVENT
+UID:1002-día-internacional-de-la-no-vio@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la No Violencia
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/non-violence
+END:VEVENT
+BEGIN:VEVENT
+UID:1005-día-mundial-de-los-docentes@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de los Docentes
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/teachers
+END:VEVENT
+BEGIN:VEVENT
+UID:1010-día-mundial-de-la-salud-mental@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Salud Mental
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/mental-health
+END:VEVENT
+BEGIN:VEVENT
+UID:1011-día-internacional-de-la-niña@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Niña
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/girl
+END:VEVENT
+BEGIN:VEVENT
+UID:1013-día-internacional-para-la-redu@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional para la Reducción del Riesgo de Desastres
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/disaster-reduction
+END:VEVENT
+BEGIN:VEVENT
+UID:1016-día-mundial-de-la-alimentación@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Alimentación
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/food
+END:VEVENT
+BEGIN:VEVENT
+UID:1017-día-internacional-para-la-erra@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional para la Erradicación de la Pobreza
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/poverty
+END:VEVENT
+BEGIN:VEVENT
+UID:1022-día-mundial-del-cerebro@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del Cerebro
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/brain
+END:VEVENT
+BEGIN:VEVENT
+UID:1106-día-internacional-para-la-prev@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional para la Prevención de la Explotación del Medio Ambiente en la Guerra y los Conflictos Armados
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/environment-exploitation
+END:VEVENT
+BEGIN:VEVENT
+UID:1110-día-mundial-de-la-ciencia-para@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Ciencia para la Paz y el Desarrollo
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/science
+END:VEVENT
+BEGIN:VEVENT
+UID:1114-día-mundial-de-la-diabetes@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Diabetes
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/diabetes
+END:VEVENT
+BEGIN:VEVENT
+UID:1116-día-internacional-para-la-tole@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional para la Tolerancia
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/tolerance
+END:VEVENT
+BEGIN:VEVENT
+UID:1119-día-mundial-del-retrete@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del Retrete
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/toilet
+END:VEVENT
+BEGIN:VEVENT
+UID:1120-día-mundial-de-la-infancia@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Infancia
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/childrens-day
+END:VEVENT
+BEGIN:VEVENT
+UID:1121-día-mundial-de-la-televisión@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial de la Televisión
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/television
+END:VEVENT
+BEGIN:VEVENT
+UID:1125-día-internacional-de-la-elimin@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de la Eliminación de la Violencia contra la Mujer
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/violence-against-women
+END:VEVENT
+BEGIN:VEVENT
+UID:1201-día-mundial-del-sida@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Día Mundial del SIDA
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/aids
+END:VEVENT
+BEGIN:VEVENT
+UID:1202-día-internacional-para-la-abol@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional para la Abolición de la Esclavitud
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/slavery
+END:VEVENT
+BEGIN:VEVENT
+UID:1203-día-internacional-de-las-perso@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional de las Personas con Discapacidad
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/persons-disabilities
+END:VEVENT
+BEGIN:VEVENT
+UID:1205-día-internacional-del-voluntar@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional del Voluntariado
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/volunteers
+END:VEVENT
+BEGIN:VEVENT
+UID:1209-día-internacional-contra-la-co@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional contra la Corrupción
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/corruption
+END:VEVENT
+BEGIN:VEVENT
+UID:1210-día-de-los-derechos-humanos@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+RRULE:FREQ=YEARLY
+SUMMARY:Día de los Derechos Humanos
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/human-rights
+END:VEVENT
+BEGIN:VEVENT
+UID:1218-día-internacional-del-migrante@dias-internacionales
+DTSTAMP:20260423T094758Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+RRULE:FREQ=YEARLY
+SUMMARY:Día Internacional del Migrante
+CATEGORIES:Día Internacional
+URL:https://www.unesco.org/es/days/migrants
+END:VEVENT
+END:VCALENDAR
